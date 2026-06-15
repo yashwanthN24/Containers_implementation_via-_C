@@ -1,0 +1,104 @@
+---
+-
+  title: "Mini root filesystem"
+  desc: |
+    Minimal root filesystem.
+    For use in containers
+    and minimal chroots.
+  branch: v3.24
+  arch: x86_64
+  version: 3.24.0
+  flavor: alpine-minirootfs
+  file: alpine-minirootfs-3.24.0-x86_64.tar.gz
+  iso: alpine-minirootfs-3.24.0-x86_64.tar.gz
+  date: 2026-06-09
+  time: 14:13:43
+  size: 3717879
+  sha256: de9a11c0e0e7e9c94db3ed8af7b450eafc0b13687bd7e9199d55050f20aa0a89
+  sha512: 174aebf5493fb4a02f027c2b0130b66950bad2dd47475c2a0d1c2a7a09825a8edea0b254e15900355963a6a5f94e64c44184bc826c52cc71c2a7ba5d47547b78
+-
+  title: "Netboot"
+  desc: |
+    Kernel, initramfs and modloop for
+    netboot.
+    
+  branch: v3.24
+  arch: x86_64
+  version: 3.24.0
+  flavor: alpine-netboot
+  file: alpine-netboot-3.24.0-x86_64.tar.gz
+  iso: alpine-netboot-3.24.0-x86_64.tar.gz
+  date: 2026-06-09
+  time: 14:15:15
+  size: 392112078
+  sha256: eb8081d779547fd04a3c0c493bb34217bcac59e3eaea058caeb44be9013c2f8e
+  sha512: 168bca234d76a2801d28eafc2c31cbf737d565e80e6d6c636a113bdba2b7ef71cf8251032c719d075347a984598a2d5e5d05bd2355aebf4a7cea764e2cc28099
+-
+  title: "Standard"
+  desc: |
+    Alpine as it was intended.
+    Just enough to get you started.
+    Network connection is required.
+  branch: v3.24
+  arch: x86_64
+  version: 3.24.0
+  flavor: alpine-standard
+  file: alpine-standard-3.24.0-x86_64.iso
+  iso: alpine-standard-3.24.0-x86_64.iso
+  date: 2026-06-09
+  time: 14:16:28
+  size: 369098752
+  sha256: 9f8bf67c1604381bf056f907d77adaf301fad9cc7b9e1fb73660c1b66f3ebd9f
+  sha512: 22c4ee5ba7759c6f75d52897453786049c4e7e722e2645cc5d5d3af15085c59505bb0e2767c31173158eef8358039b6c3f63aae458a2823e1a59cbaaccdfdd86
+-
+  title: "Extended"
+  desc: |
+    Most common used packages included.
+    Suitable for routers and servers.
+    Runs from RAM.
+    Includes AMD and Intel microcode updates.
+  branch: v3.24
+  arch: x86_64
+  version: 3.24.0
+  flavor: alpine-extended
+  file: alpine-extended-3.24.0-x86_64.iso
+  iso: alpine-extended-3.24.0-x86_64.iso
+  date: 2026-06-09
+  time: 14:17:53
+  size: 1455341568
+  sha256: a9d8cc8c8176aabacde80d705569da102a90475f78424f57c8844612f2515511
+  sha512: 616cf9ef45867e0a50bc34f63379b131575de53ba99bd6d5921fa64942ccec908be27757af3ada03eed5fda2719a2ebfed9138d1b883d21644eded51502939f5
+-
+  title: "Virtual"
+  desc: |
+    Similar to standard.
+    Slimmed down kernel.
+    Optimized for virtual systems.
+  branch: v3.24
+  arch: x86_64
+  version: 3.24.0
+  flavor: alpine-virt
+  file: alpine-virt-3.24.0-x86_64.iso
+  iso: alpine-virt-3.24.0-x86_64.iso
+  date: 2026-06-09
+  time: 14:18:19
+  size: 69206016
+  sha256: 6cd1a38ae05cf96a5d0cbb2ddd6c630834babfeca1ecc5d1f05ec0b06b886102
+  sha512: a982c1027878c8d6a1abee3f7a6ff31c435d136e5e23e92e635e0ec0428debb09a455142e0525f2f2ad0bd0be7df56b92563fda16db393632166d8e0cdfef90e
+-
+  title: "Xen"
+  desc: |
+    Built-in support for Xen Hypervisor.
+    Includes packages targetted at Xen usage.
+    Use for Xen Dom0.
+  branch: v3.24
+  arch: x86_64
+  version: 3.24.0
+  flavor: alpine-xen
+  file: alpine-xen-3.24.0-x86_64.iso
+  iso: alpine-xen-3.24.0-x86_64.iso
+  date: 2026-06-09
+  time: 14:19:42
+  size: 1528430592
+  sha256: 5d2c4fae232c011c366eaae598508cab8615cda8607063aa5aed716248d55285
+  sha512: 4548f1953d0006888aa3847b09ee871eca1744bf5f771ef0a5a234115584737f80995ccb1e8598b7de10b1a8e034d6a94ceda13883957e58f4289f289602385c
